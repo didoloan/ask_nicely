@@ -6,12 +6,11 @@ members = [
 ]
 
 [workspace.package]
-homepage = "https://actix.rs"
 repository = "https://github.com/didoloan/ask_nicely"
 license = "MIT OR Apache-2.0"
 edition = "2021"
-version = "0.2.0"
 
 
-[workspace.dependencies]
+[patch.crates-io]
 ask_nicely = { path = "./ask_nicely" }
+nicely_macros = { path = "./nicely_macros" }
