@@ -1,0 +1,6 @@
+/target
+/*/target
+*.lock
+/*/*.lock
+.env
+.vscode
